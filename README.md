@@ -6,6 +6,8 @@ A Three.js off-road game set on the Tibetan Plateau. Build the **2.4 km open-sou
 
 **[在线玩完整版 · Play 20 km](https://tibet.hashneuron.space/)**　·　[关注开发者 · Follow on X](https://x.com/BlockInsight214)　·　[商务合作 · Contact](mailto:feng73440@gmail.com?subject=Changthang%20Drive%20-%20Partnership)
 
+**[💜 爱发电 · Sponsor on Afdian](https://afdian.com/a/changthang)**　喜欢这段旅程？你可以自愿赞助服务器运行和游戏开发。无需赞助即可游玩。
+
 [![在线完整版实机画面：越野车驶过映着雪山的盐湖 · Sky Mirror, full game](docs/gallery/sky-mirror.jpg)](https://tibet.hashneuron.space/)
 
 ## 开源与合作 · Open source & partnerships
