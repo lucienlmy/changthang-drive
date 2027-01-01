@@ -122,6 +122,10 @@ try {
   await step(2);
   await page.locator('#loader').waitFor({ state: 'hidden' });
   const start = await state();
+  const fullDrive = page.locator('#finish a.full-drive');
+  await check('驾驶时不展示在线版入口', async () => {
+    assert(await fullDrive.count() === 1 && await fullDrive.isHidden(), '入口应只在抵达后显示');
+  });
   await check('开局截图 preview.jpg', () => shot('preview.jpg'));
 
   if (!quick) {
@@ -656,6 +660,10 @@ try {
         });
         await page.waitForTimeout(800);
         await shot('finish.jpg');
+        assert(await fullDrive.isVisible(), '遗漏 20 公里在线版入口');
+        assert(await fullDrive.evaluate(a => a.href === 'https://tibet.hashneuron.space/' &&
+          a.target === '_blank' && a.relList.contains('noopener') && a.relList.contains('noreferrer')),
+          '在线版应由玩家主动在独立标签页打开');
 
         const ui = await page.evaluate(() => ({
           time: document.querySelector('#finish-time').textContent.trim(),

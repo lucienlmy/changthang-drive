@@ -451,6 +451,25 @@ kbd {
 .stats dt { font-size: 10px; letter-spacing: .32em; color: var(--soft); }
 .stats dd { margin-top: 8px; font: 600 40px/1 var(--num); font-variant-numeric: tabular-nums; }
 .stats small { margin-left: 4px; font: 400 10px var(--sans); color: var(--soft); }
+.full-drive {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 12px;
+  padding: 0 18px;
+  border: 1px solid #f2a23c88;
+  border-radius: 99px;
+  background: #0b1116b3;
+  color: #ffd493;
+  font-size: 13px;
+  letter-spacing: .06em;
+  text-decoration: none;
+  touch-action: manipulation;
+}
+.full-drive:hover { border-color: var(--amber); color: var(--white); }
+.full-drive:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
 
 /* ---------- 加载 / 失败 ---------- */
 .loader {
@@ -545,6 +564,7 @@ kbd {
 
 @media (max-height: 520px) {
   .overlay { padding: 14px 24px; }
+  .full-drive { margin-top: 6px; }
   .sheet h2 { font-size: 24px; }
   .sheet h2::after { margin-top: 8px; }
   .primary { margin-top: 16px; padding-block: 10px; }
